@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { ArrowRight, Menu, Monitor, Smartphone, X } from 'lucide-react'
 import Reveal from './Reveal'
 import TabStage from './TabStage'
-import { navItems, theoryData, monopolyFormsData, stateMonopolyData, stateMonopolyEssence, stateMonopolyVietnam, historicalRolePositive, historicalRoleLimitations, historicalRoleConclusion, bigTechData, practicalTabs, conclusionData, creativeProductData } from '../data/presentationDeck'
+import { navItems, theoryData, stateMonopolyData, stateMonopolyEssence, stateMonopolyVietnam, historicalRolePositive, historicalRoleLimitations, historicalRoleConclusion, bigTechData, practicalTabs, conclusionData, creativeProductData } from '../data/presentationDeck'
 import SectionFooter from './SectionFooter'
 
 const HERO_SLIDES = [
@@ -205,7 +205,7 @@ export function HeroSection({ onStart, onNavigate }) {
                 </span>
               </h1>
               <p className="mt-6 max-w-[1320px] text-[18px] leading-[1.55] text-white/88 sm:text-[20px] md:text-[22px]">
-                Biểu hiện mới của độc quyền và độc quyền nhà nước trong điều kiện hiện nay.
+                Độc quyền nhà nước trong điều kiện hiện nay.
               </p>
             </Reveal>
 
@@ -366,7 +366,7 @@ export function TheorySection({ onNavigate }) {
       eyebrow="Phần I"
       title="Cơ sở lý luận"
       intro="Phần này rút gọn các luận điểm nền tảng để dễ trình bày: vì sao độc quyền hình thành, nhà nước tham gia thế nào và giá trị lý luận của Lênin nằm ở đâu."
-      footer={{ back: 'hero', backLabel: 'Quay lại Mở đầu', next: 'monopoly-forms', nextLabel: 'Tiếp tục Biểu hiện mới', onNavigate }}
+      footer={{ back: 'hero', backLabel: 'Quay lại Mở đầu', next: 'state-monopoly', nextLabel: 'Tiếp tục Độc quyền nhà nước', onNavigate }}
     >
       <div className="grid gap-4 lg:grid-cols-3">
         {theoryData.map((card, index) => (
@@ -382,34 +382,14 @@ export function TheorySection({ onNavigate }) {
   )
 }
 
-export function MonopolyFormsSection({ onNavigate }) {
-  return (
-    <SectionWrapper
-      eyebrow="Phần II"
-      title="Biểu hiện mới của độc quyền"
-      intro="Trong kinh tế số, độc quyền không chỉ là kiểm soát hàng hóa mà còn là kiểm soát nền tảng, dữ liệu, công nghệ lõi và cổng vào thị trường."
-      footer={{ back: 'theory', backLabel: 'Quay lại Cơ sở lý luận', next: 'state-monopoly', nextLabel: 'Tiếp tục Độc quyền nhà nước', onNavigate }}
-    >
-      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-        {monopolyFormsData.map((feature, index) => (
-          <FeatureCard key={feature.title} feature={feature} />
-        ))}
-      </div>
-      <div className="mt-6 rounded-[24px] border border-[#b9d8ef] bg-[#eef7fd] p-5 text-sm leading-[1.8] text-[#526179] md:p-6">
-        <span className="font-semibold text-[#4287b5]">Highlight:</span> Độc quyền hiện đại bám vào
-        nền tảng số, dữ liệu lớn, công nghệ lõi và khả năng khóa người dùng trong hệ sinh thái.
-      </div>
-    </SectionWrapper>
-  )
-}
 
 export function StateMonopolySection({ onNavigate }) {
   return (
     <SectionWrapper
       eyebrow="Phần III"
-      title="Độc quyền nhà nước"
+      title="Biểu hiện mới của độc quyền nhà nước"
       intro={stateMonopolyEssence}
-      footer={{ back: 'monopoly-forms', backLabel: 'Quay lại Biểu hiện mới', next: 'historical-role', nextLabel: 'Tiếp tục Vai trò lịch sử', onNavigate }}
+      footer={{ back: 'theory', backLabel: 'Quay lại Cơ sở lý luận', next: 'historical-role', nextLabel: 'Tiếp tục Vai trò lịch sử', onNavigate }}
     >
       <div className="grid gap-4 lg:grid-cols-3">
         {stateMonopolyData.map((block, index) => {

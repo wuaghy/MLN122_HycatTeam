@@ -14,7 +14,6 @@ import {
 export const navItems = [
   { id: 'hero', label: 'Mở đầu' },
   { id: 'theory', label: 'Cơ sở lý luận' },
-  { id: 'monopoly-forms', label: 'Biểu hiện mới' },
   { id: 'state-monopoly', label: 'Độc quyền nhà nước' },
   { id: 'historical-role', label: 'Vai trò lịch sử' },
   { id: 'practical', label: 'Thực tiễn' },
@@ -90,71 +89,40 @@ export const theoryData = [
   },
 ]
 
-export const monopolyFormsData = [
-  {
-    icon: Network,
-    title: 'Độc quyền nền tảng số',
-    summary:
-      'Nền tảng giữ vai trò cổng vào thị trường, kiểm soát nơi người dùng gặp sản phẩm và dịch vụ.',
-    bullets: ['Quyền định vị nội dung và lưu lượng', 'Khóa hệ sinh thái người dùng', 'Làm chủ hạ tầng tương tác'],
-  },
-  {
-    icon: Database,
-    title: 'Độc quyền dữ liệu lớn',
-    summary:
-      'Dữ liệu trở thành tài sản chiến lược, tạo lợi thế học máy, cá nhân hóa và dự báo hành vi.',
-    bullets: ['Dữ liệu càng nhiều, mô hình càng mạnh', 'Rào cản gia nhập ngày càng cao', 'Tích lũy dữ liệu thay cho tích lũy hàng hóa'],
-  },
-  {
-    icon: Cpu,
-    title: 'Độc quyền công nghệ lõi',
-    summary:
-      'AI, chip, cloud, thuật toán và tiêu chuẩn kỹ thuật trở thành điểm then chốt của sức mạnh độc quyền.',
-    bullets: ['Nắm công nghệ gốc', 'Chi phối chuỗi cung ứng', 'Quyết định tốc độ đổi mới'],
-  },
-  {
-    icon: Building2,
-    title: 'Vai trò công ty xuyên quốc gia',
-    summary:
-      'Các tập đoàn xuyên biên giới mở rộng quyền lực qua mua bán, liên minh và kiểm soát chuỗi giá trị.',
-    bullets: ['Thâu tóm thị trường mới', 'Tối ưu lợi nhuận toàn cầu', 'Điều phối công nghệ và vốn'],
-  },
-]
 
 export const stateMonopolyEssence = [
-  "Bản chất: Sự kết hợp sức mạnh của các tổ chức độc quyền tư nhân với sức mạnh của nhà nước tư bản thành một thiết chế và thể chế thống nhất nhằm phục vụ lợi ích của các tổ chức độc quyền và cứu nguy cho chủ nghĩa tư bản.",
-  "Nguyên nhân 1: Tích tụ và tập trung tư bản cao độ làm cơ cấu kinh tế lớn đòi hỏi một trung tâm điều tiết xã hội từ nhà nước.",
-  "Nguyên nhân 2: Sự phát triển của phân công lao động xã hội làm xuất hiện các ngành mới cần vốn lớn mà tư nhân không thể làm (như hàng không vũ trụ, năng lượng, giao thông).",
-  "Nguyên nhân 3: Sự thống trị của độc quyền làm gia tăng mâu thuẫn giai cấp, nhà nước phải can thiệp để xoa dịu.",
-  "Nguyên nhân 4: Xu hướng quốc tế hóa kinh tế và cạnh tranh quốc tế gay gắt đòi hỏi nhà nước làm hậu thuẫn (hàng rào thuế quan, bảo hộ).",
+  "Trong điều kiện ngày nay, chủ nghĩa tư bản độc quyền nhà nước đã có những biểu hiện mới gắn liền với sự phát triển của khoa học công nghệ và hội nhập quốc tế.",
+  "Cơ chế quan hệ nhân sự thay đổi với thể chế đa nguyên, phân chia quyền lực và sự thỏa hiệp giữa các thế lực tư bản.",
+  "Sở hữu nhà nước gia tăng vai trò trong đầu tư hạ tầng, nghiên cứu khoa học cơ bản và cổ phần tại các tập đoàn lớn.",
+  "Vai trò điều tiết kinh tế của nhà nước thể hiện rõ qua việc tăng cường viện trợ ưu đãi để giải quyết khủng hoảng và duy trì sự lệ thuộc của các nước đang phát triển.",
 ]
 
 export const stateMonopolyData = [
   {
     icon: ShieldCheck,
-    title: 'Sự kết hợp về nhân sự',
+    title: 'Cơ chế quan hệ nhân sự',
     bullets: [
-      'Sự đan xen nhân sự hai chiều: nhà tư bản làm quan chức và quan chức làm giám đốc (VD: Henry Paulson - cựu CEO Goldman Sachs làm Bộ trưởng Tài chính Mỹ).',
-      'Lập các hội đồng tư vấn chính phủ với sự tham gia của các tỷ phú công nghệ (Big Tech) để định hình chính sách.',
-      'Sử dụng các tổ chức vận động hành lang (Lobby) để thông qua luật có lợi cho tập đoàn độc quyền.',
+      'Thể chế đa nguyên trong phân chia quyền lực nhà nước trở thành phổ biến.',
+      'Xuất hiện cơ chế thỏa hiệp để cùng tồn tại, cùng phân chia quyền lực giữa các thế lực tư bản độc quyền.',
+      'Trọng tâm quyền lực nhà nước thường thuộc về một thế lực trung dung có vị thế cân bằng giữa các phe đối địch.',
     ],
   },
   {
     icon: Landmark,
-    title: 'Hình thành và phát triển sở hữu nhà nước',
+    title: 'Sở hữu nhà nước',
     bullets: [
-      'Nhà nước xây dựng, mua lại các doanh nghiệp và dùng ngân sách để cứu trợ tư bản khi khủng hoảng.',
-      'Ví dụ: Chương trình TARP (700 tỷ USD) của Mỹ cứu vãn các ngân hàng và tập đoàn bảo hiểm như AIG khỏi sụp đổ năm 2008.',
-      'Các đạo luật trợ cấp khổng lồ cho ngành công nghiệp lõi (Ví dụ: Đạo luật CHIPS Act 2022 của Mỹ trợ cấp hàng chục tỷ USD cho các công ty bán dẫn như TSMC, Intel).',
+      'Chi tiêu ngân sách bị quản lý chặt chẽ; chống lạm phát và thất nghiệp được ưu tiên.',
+      'Cổ phần của nhà nước trong các ngân hàng và công ty lớn trở thành phổ biến (VD: Giải cứu ngân hàng trong khủng hoảng).',
+      'Tăng cường đầu tư nhà nước để khắc phục chi phí tốn kém trong nghiên cứu khoa học cơ bản và kết cấu hạ tầng.',
     ],
   },
   {
     icon: Blocks,
-    title: 'Sự điều tiết kinh tế của nhà nước',
+    title: 'Công cụ điều tiết kinh tế',
     bullets: [
-      'Ngân sách và thuế: Điều tiết bằng các chính sách ưu đãi thuế, tín dụng cho độc quyền.',
-      'Mua sắm công: Nhà nước là khách hàng lớn nhất, tiêu thụ phần lớn sản phẩm (đặc biệt là vũ khí, công nghệ quốc phòng).',
-      'Kế hoạch hóa vĩ mô: Dùng công cụ pháp luật để can thiệp, ổn định thị trường, bảo vệ quyền lợi của tư bản độc quyền trên trường quốc tế.',
+      'Viện trợ ưu đãi từ nguồn lực nhà nước có xu hướng gia tăng, trở thành công cụ điều tiết kinh tế vĩ mô.',
+      'Sử dụng viện trợ kinh tế, kỹ thuật, quân sự để duy trì sự lệ thuộc của các nước đang phát triển (thực dân mới).',
+      'Nhà nước can thiệp tinh vi nhằm cứu nguy các tập đoàn độc quyền, giải quyết hàng hóa tồn đọng và mở rộng thị trường.',
     ],
   },
 ]

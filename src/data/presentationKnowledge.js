@@ -33,14 +33,6 @@ export const presentationKnowledge = {
       ],
     },
     {
-      id: 'monopoly-forms',
-      title: 'Biểu hiện mới của độc quyền',
-      facts: [
-        'Độc quyền hiện đại biểu hiện qua nền tảng số, dữ liệu lớn, công nghệ lõi và hệ sinh thái khóa người dùng.',
-        'Trong kinh tế số, cổng vào thị trường và hạ tầng phân phối có thể quan trọng hơn hàng hóa hữu hình.',
-      ],
-    },
-    {
       id: 'state-monopoly',
       title: 'Độc quyền nhà nước',
       facts: [

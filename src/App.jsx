@@ -4,7 +4,6 @@ import { navItems } from './data/presentationDeck'
 import {
   GameShowcase,
   HeroSection,
-  MonopolyFormsSection,
   PracticalSection,
   StateMonopolySection,
   HistoricalRoleSection,
@@ -110,7 +109,6 @@ function App() {
   const screen = {
     hero: <HeroSection onStart={() => goSection('theory')} onNavigate={goSection} />,
     theory: <TheorySection onNavigate={goSection} />,
-    'monopoly-forms': <MonopolyFormsSection onNavigate={goSection} />,
     'state-monopoly': <StateMonopolySection onNavigate={goSection} />,
     'historical-role': <HistoricalRoleSection onNavigate={goSection} />,
     practical: <PracticalSection onNavigate={goSection} />,
